@@ -50,7 +50,7 @@ function sosText(name, location, battery) {
         name + " pressed the SOS button in START SAFE WALK and may need help.\n\n" +
         (location
             ? "📍 Location: https://maps.google.com/?q=" + location.text + "\n" +
-              "The live map below follows them for the next hour.\n"
+            "The live map below follows them for the next hour.\n"
             : "📍 Their location could not be found.\n") +
         (battery !== null ? "🔋 Phone battery: " + battery + "%\n" : "") +
         "🕒 " + nowIST() + "\n\n" +
@@ -144,13 +144,13 @@ module.exports = async (req, res) => {
             if (r.messageId) {
                 await tg("stopMessageLiveLocation", {
                     chat_id: r.chatId, message_id: r.messageId
-                }).catch(() => {});
+                }).catch(() => { });
             }
             await tg("sendMessage", {
                 chat_id: r.chatId,
                 text: "✅ " + name + " has marked themselves SAFE.\n" +
-                      "🕒 " + nowIST() + "\n" +
-                      "Live location sharing has stopped."
+                    "🕒 " + nowIST() + "\n" +
+                    "Live location sharing has stopped."
             });
         });
         const sent = results.filter(x => x.ok).length;
@@ -161,8 +161,8 @@ module.exports = async (req, res) => {
     const results = await forEach(recipients, r => tg("sendMessage", {
         chat_id: r.chatId,
         text: "🔔 Test alert from " + name + " (START SAFE WALK).\n" +
-              "This is only a test, no action is needed. " +
-              "If they press SOS, you will get their alert and live location here."
+            "This is only a test, no action is needed. " +
+            "If they press SOS, you will get their alert and live location here."
     }));
     const sent = results.filter(x => x.ok).length;
     send(res, 200, {

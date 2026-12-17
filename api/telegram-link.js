@@ -61,8 +61,8 @@ module.exports = async (req, res) => {
             await tg("sendMessage", {
                 chat_id: chat.id,
                 text: "✅ You are now an emergency contact for " +
-                      (name || "a START SAFE WALK user") + ".\n" +
-                      "If they press SOS, their alert and location will arrive here."
+                    (name || "a START SAFE WALK user") + ".\n" +
+                    "If they press SOS, their alert and location will arrive here."
             });
         } catch (e) {
             // the link still works even if this confirmation fails
