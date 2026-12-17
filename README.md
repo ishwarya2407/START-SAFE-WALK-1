@@ -3,6 +3,11 @@ START SAFE WALK is a women’s safety mobile application designed to help women 
 The application focuses on emergency assistance, location tracking, suspicious activity detection, and quick SOS alerts.
 
 Our goal is to provide a simple, accessible, and reliable safety solution using mobile technology.
+## 🌐 Live Demo
+
+Experience START SAFE WALK here:
+https://start-safe-walk.vercel.app/?utm_source=chatgpt.com
+
 
 🎯 Objectives
 
